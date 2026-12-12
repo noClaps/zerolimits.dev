@@ -66,7 +66,7 @@ $$
 \mathcal{E} = \{ 0, 2, 4, 6, 8, 10, \dots \}
 $$
 
-You'd think this would be half the size of the natural number set, given we're only including half the natural numbers by excluding all the odd numbers. However, we can map every element in ${}\mathcal{E}{}$to a natural number:
+You'd think this would be half the size of the natural number set, given we're only including half the natural numbers by excluding all the odd numbers. However, we can map every element in ${}\mathcal{E}{}$ to a natural number:
 
 $$
 \begin{aligned}
