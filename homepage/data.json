@@ -35,8 +35,8 @@
     "nc": {
       "name": "NC",
       "description": "A new programming language that I'm working on.",
-      "link": "https://nc.klado.dev",
-      "source": "https://arbor.klado.dev/nclang"
+      "link": "https://nc.zerolimits.dev",
+      "source": "https://github.com/noClaps/nc"
     },
     "news": {
       "name": "News",
