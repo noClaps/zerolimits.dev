@@ -45,29 +45,11 @@
       "source": "https://github.com/noClaps/news",
       "languages": ["html", "css", "javascript"]
     },
-    "passgen": {
-      "name": "passgen",
-      "description": "A command line tool to generate passwords of a given length",
-      "source": "https://github.com/noClaps/passgen",
-      "languages": ["c"]
-    },
-    "psc": {
-      "name": "psc",
-      "description": "A command line tool to check the strength of a password",
-      "source": "https://github.com/noClaps/psc",
-      "languages": ["c"]
-    },
     "qcsim": {
       "name": "QCSim",
       "description": "A quantum computer simulation research project.",
       "source": "https://github.com/noClaps/qcsim",
       "languages": ["rust"]
-    },
-    "random": {
-      "name": "random",
-      "description": "A command line tool to generate random numbers",
-      "source": "https://github.com/noClaps/random",
-      "languages": ["c"]
     },
     "serve": {
       "name": "serve",
