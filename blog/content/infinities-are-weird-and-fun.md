@@ -2,6 +2,7 @@
 title: Infinities are weird and fun
 date: 2026-11-23
 ---
+
 Given the name of my site is ZeroLimits, I figured it was about time we talk about infinities.
 
 You've probably heard of infinity before as the "largest number" or something along those lines. That might make sense at first glance, but the definition breaks down pretty quickly if you think about it. How can there be a largest number? Can't you just add 1?
@@ -120,7 +121,7 @@ $$
 3 & \mapsto -2 \\
 4 & \mapsto 2 \\
 \vdots \\
-n & \mapsto (-1)^{n} \left\lceil  \frac{n}{2}  \right\rceil 
+n & \mapsto (-1)^{n} \left\lceil  \frac{n}{2}  \right\rceil
 \end{aligned}
 $$
 
@@ -161,7 +162,7 @@ Uh... where do we start? Okay let's write 0. But then what? We can't write ${}0.
 
 We can't count the real numbers, it's **uncountably infinite**. The complex numbers ${}\mathbb{C}{}$ are therefore also uncountably infinite, as they're a superset of the real numbers.
 
-![Some different sets of numbers as a Venn diagram. Red means they're countably infinite, blue means they're uncountably infinite.](number-sets.svg)
+![Some different sets of numbers as a Venn diagram. Red means they're countably infinite, blue means they're uncountably infinite.](./assets/infinities-are-weird-and-fun/number-sets.svg)
 
 ## Repeating decimals
 
@@ -327,7 +328,7 @@ $$
 \sum_{n=0}^{\infty} \frac{1}{2^{n}} = 2
 $$
 
-![The graph of ${}y=\sum_{n=0}^{x} \frac{1}{2^{n}}{}$. The red line gets closer and closer to ${}y=2{}$ but never reaches it.](zeno-dichotomy.svg)
+![The graph of ${}y=\sum_{n=0}^{x} \frac{1}{2^{n}}{}$. The red line gets closer and closer to ${}y=2{}$ but never reaches it.](./assets/infinities-are-weird-and-fun/zeno-dichotomy.svg)
 
 What about something like this:
 
