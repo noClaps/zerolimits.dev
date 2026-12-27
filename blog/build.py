@@ -30,9 +30,11 @@ def build_post(path):
 
 
 metadata = []
-for file in glob("blog/content/*.md"):
+for file in glob("blog/content/*.md") + glob("blog/content/*/index.md"):
     meta = get_meta(file)
-    meta["slug"] = file.replace("blog/content/", "").replace(".md", "")
+    meta["slug"] = (
+        file.replace("blog/content/", "").replace("/index.md", "").replace(".md", "")
+    )
     meta["path"] = file
     metadata.append(meta)
 metadata.sort(key=lambda x: x["date"], reverse=True)

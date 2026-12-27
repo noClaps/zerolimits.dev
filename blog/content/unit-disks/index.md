@@ -9,7 +9,7 @@ I recently watched a [3Blue1Brown video](https://www.youtube.com/watch?v=j2OwxOG
 
 Say your friend makes you a bet. They say they are going to place 10 points wherever they'd like on a [plane](https://en.wikipedia.org/wiki/Euclidean_plane), and your goal is to place [unit circles](https://en.wikipedia.org/wiki/Unit_circle) on the plane such that no two circles overlap and all of the points are inside a circle. If you are able to place the circles effectively, you win and they have to pay you $100. Otherwise, your friend wins, and you have to pay them $100. The question is, can you always guarantee a victory, no matter what pattern they give you?
 
-![An example of a successful unit disks solution. All of the circles are the same (unit) size, some of the circles have multiple points, others only have one, and none of the circles are overlapping.](./assets/unit-disks/successful-unit-disks-solution.svg)
+![An example of a successful unit disks solution. All of the circles are the same (unit) size, some of the circles have multiple points, others only have one, and none of the circles are overlapping.](successful-unit-disks-solution.svg)
 
 ## The solution
 
@@ -25,25 +25,25 @@ It's hard to predict what set of points your friend would pick, or how you'd go 
 
 On the walk, you remember that you needed to get some oranges, so you head to the nearest grocery store. The oranges are laid out in a really nice pyramid:
 
-![A nicely arranged pyramid of oranges at a grocery store. Source: [This display of oranges : r/oddlysatisfying](https://www.reddit.com/r/oddlysatisfying/comments/b75dgf/this_display_of_oranges/)](./assets/unit-disks/25r5mrerq5p21.jpg)
+![A nicely arranged pyramid of oranges at a grocery store. Source: [This display of oranges : r/oddlysatisfying](https://www.reddit.com/r/oddlysatisfying/comments/b75dgf/this_display_of_oranges/)](25r5mrerq5p21.jpg)
 
 While looking at this pyramid, you start thinking about [circle packing](https://en.wikipedia.org/wiki/Circle_packing). If we want to maximise the chances of any point being in a circle, we want the circles to be packed as close together as possible. So how do we do that?
 
 One thought would be to lay the circles out on a square grid:
 
-![Unit circles laid out in a square grid. Not to scale.](./assets/unit-disks/square-circle-packing.svg)
+![Unit circles laid out in a square grid. Not to scale.](square-circle-packing.svg)
 
 But look at how much space is being wasted in between the circles! Surely we can do better than this.
 
 Indeed, we can, and the solution is something the grocery store has figured out for you right in front of your eyes! You look at the pyramid of oranges and you notice the arrangement they're in. Every sphere has 6 other spheres around it, instead of just 4 as in our square grid. And there's much less space between them too!
 
-![Unit circles laid out in a hexagonal grid. The hexagon surrounding the center circle shows the layout of the hexagonal grid. Not to scale.](./assets/unit-disks/hexagonal-circle-packing.svg)
+![Unit circles laid out in a hexagonal grid. The hexagon surrounding the center circle shows the layout of the hexagonal grid. Not to scale.](hexagonal-circle-packing.svg)
 
 This is, in fact, the [densest solution for packing circles](https://arxiv.org/abs/1009.4322v1).
 
 Okay, so based on this, how can we find out the probability that a point placed randomly on this grid is going to lie inside one of the circles? Well, looking at that center circle that's been inscribed into a hexagon, we can see that the whole grid is just that shape tiled forever (the diagram only shows a part of it, I couldn't be bothered to draw an infinite grid), so if we can find out the probability for that one shape, we know the probability for the whole grid!
 
-![A circle inscribed into a hexagon. Not to scale.](./assets/unit-disks/hexagon-inscribed-circle.svg)
+![A circle inscribed into a hexagon. Not to scale.](hexagon-inscribed-circle.svg)
 
 Finally, time for some math! Since we know that the point is guaranteed to be somewhere inside the hexagon, all we need to find to get the probability of the point being inside the circle is how much of that hexagon the circle takes up, i.e.
 
@@ -61,7 +61,7 @@ $$
 
 The area of the hexagon is a bit trickier, but we can break it down into smaller parts. We know that this is a regular hexagon, meaning all of the sides have equal length. This also means that the 6 triangles that make up this hexagon are equilateral triangles.
 
-![The regular triangles that make up the hexagon, and a blue line that is the radius of the circle and perpendicular to the edge of the hexagon. Not to scale.](./assets/unit-disks/hexagon-triangles.svg)
+![The regular triangles that make up the hexagon, and a blue line that is the radius of the circle and perpendicular to the edge of the hexagon. Not to scale.](hexagon-triangles.svg)
 
 If we label the side of the triangle ${}x{}$, then the bottom side of the perpendicular triangle is ${}\frac{x}{2}{}$ and the hypotenuse is ${}x{}$. We can then use the Pythagoras theorem to figure out what ${}x{}$ should be:
 

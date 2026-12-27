@@ -23,7 +23,7 @@ I didn't really do any photo editing this year, and I only uploaded one photo to
 
 For my editor, I switched between Zed and Neovim a bunch throughout the year, mostly with the default theme on both. However, in December I decided to try making (vibe-coding) my own editor instead. Just before I started writing this post I deleted Zed and switched to [Pluto](https://github.com/noClaps/pluto). It's built exactly how I want it, with all the features I want and none of the ones I don't. Here's me writing this very post in it:
 
-![A screenshot of me writing this post in Pluto.](./assets/recap-2026/pluto-2026.png)
+![A screenshot of me writing this post in Pluto.](pluto-2026.png)
 
 Given this is kind of an "internal" project, I don't really have much else to say about it. If you're interested in what decisions were made and why, most of those are documented in the repo. While the LLM wrote the code for it, I was the one designing and making decisions throughout. I've already asked for a bunch of changes while in the process of writing this post and I'll likely ask for more as I continue doing more stuff with it.
 

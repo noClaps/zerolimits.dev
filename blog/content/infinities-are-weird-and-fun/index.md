@@ -162,7 +162,7 @@ Uh... where do we start? Okay let's write 0. But then what? We can't write ${}0.
 
 We can't count the real numbers, it's **uncountably infinite**. The complex numbers ${}\mathbb{C}{}$ are therefore also uncountably infinite, as they're a superset of the real numbers.
 
-![Some different sets of numbers as a Venn diagram. Red means they're countably infinite, blue means they're uncountably infinite.](./assets/infinities-are-weird-and-fun/number-sets.svg)
+![Some different sets of numbers as a Venn diagram. Red means they're countably infinite, blue means they're uncountably infinite.](number-sets.svg)
 
 ## Repeating decimals
 
@@ -328,7 +328,7 @@ $$
 \sum_{n=0}^{\infty} \frac{1}{2^{n}} = 2
 $$
 
-![The graph of ${}y=\sum_{n=0}^{x} \frac{1}{2^{n}}{}$. The red line gets closer and closer to ${}y=2{}$ but never reaches it.](./assets/infinities-are-weird-and-fun/zeno-dichotomy.svg)
+![The graph of ${}y=\sum_{n=0}^{x} \frac{1}{2^{n}}{}$. The red line gets closer and closer to ${}y=2{}$ but never reaches it.](zeno-dichotomy.svg)
 
 What about something like this:
 

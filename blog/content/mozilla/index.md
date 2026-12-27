@@ -15,11 +15,11 @@ There's been a sentiment recently that the Mozilla are simply [ignoring the comm
 
 They also seem to delve into politics more often than I'm really comfortable with, and despite receiving [\$400-450 million](https://uk.pcmag.com/suites/128195/mozilla-signs-lucrative-3-year-google-search-deal-for-firefox) from Google every year, they make it seem like they're the little guy that runs solely off of donations. According to their [auditor's report for 2022](https://assets.mozilla.net/annualreport/2022/mozilla-fdn-2022-fs-final-0908.pdf), they have \$1.3 billion in assets, with about \$513 million in cash alone. However, their total expenses are only \$425 million, with only \$220 million being allocated to "Software development". For a company focused on browser development, that's not a lot that's being allocated towards it.
 
-![Mozilla's assets for 2021 and 2022](./assets/mozilla/assets.png)
+![Mozilla's assets for 2021 and 2022](assets.png)
 
 As for where they even got this money, they received more than \$500 million from "Royalties",
 
-![Mozilla's revenues from royalties in 2021 and 2022](./assets/mozilla/royalties.png)
+![Mozilla's revenues from royalties in 2021 and 2022](royalties.png)
 
 which are:
 
@@ -55,19 +55,19 @@ Speaking of which, let's see how much they made from donations: less than \$10 m
 
 Okay, so where does the money go? Let's have a look at their 2022 Form 990, which is a US IRS form that provides information about a non-profit organisation to the public. This includes how much some of their executives made, which looks something like this:
 
-![A table of Mozilla's executives' earnings](./assets/mozilla/exec-earnings.png)
+![A table of Mozilla's executives' earnings](exec-earnings.png)
 
 The CEO, Mitchell Baker made nearly \$7 million! Effectively 70% of the donations went in the CEO's pockets alone, and adding up the rest of the executives comes out to around \$9.5 million. And before someone complains that Mitchell Baker was paid by a "related for-profit", I'd like to mention that the non-profit Mozilla Foundation actually owns two for-profit corporations: Mozilla Corporation and MZLA Technologies Corporation. It's pretty likely that she was paid by one of these.
 
 At first I thought it was really funny that they'd selected "An organization that normally receives a substantial part of its support from ... the general public" for "Reason for Public Charity Status". But then I thought to myself, there's no way that they make that big of a part from donations. I looked further down and saw that they said that they'd made \$9,075,862 from "Gifts, grants, contributions, and membership fees received". However, their "Gross income from interest, dividends, payments received on securities loans, rents, royalties, and income from similar sources" ended up being \$20,900,277.
 
-![Tables showing Mozilla's earnings from public support as well as private support from 2018 to 2022](./assets/mozilla/support-schedule.png)
+![Tables showing Mozilla's earnings from public support as well as private support from 2018 to 2022](support-schedule.png)
 
 I'm not a finance or accounting person, but seeing as their audit report says they made \$9.4 million from "contributions", the \$9.07 million figure doesn't make sense to me. What makes even less sense is that their "royalties" are \$510 million in their audit report, but only \$20 million in their Form 990. This means that, assuming the Form 990 and the audit report are categorising things the same way, Mozilla only made around 4% of their money from what they seem to define as "contributions".
 
 That means they wouldn't meet any of the public support tests needed to qualify as a "publically supported organisation", and would be a private foundation.
 
-![The public support percentages, and tests to see if Mozilla meets the requirements to be considered publically supported](./assets/mozilla/public-support-percentage.png)
+![The public support percentages, and tests to see if Mozilla meets the requirements to be considered publically supported](public-support-percentage.png)
 
 Is there something illegal going on here? Probably not. Like I said, I'm no money or law person, and there's a good chance I'm overlooking something or misunderstanding it. However, the numbers just don't add up and I'm a little suspicious.
 

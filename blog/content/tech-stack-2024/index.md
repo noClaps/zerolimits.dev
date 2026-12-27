@@ -21,7 +21,7 @@ I've switched over to Affinity Photo from Luminar AI, though that's only for the
 
 As for my editor, that's gone through a whole bunch of changes. Soon after I wrote the last Textack, I switched to Vim. It worked for a while, but it would crash on large files and the syntax highlighting wasn't always great either, so I ended up switching to Neovim sometime in early January. That was a lot of fun to do, though configuration wasn't always the best. After a couple months of Neovim, I finally ended up on Zed, where I still am now. It gives me a lot of the performance that Neovim did, and I get to use the shortcuts and keybinds that I'm used to. I've even made my own custom editor theme for it, here's what it looks like:
 
-![The build script for this site.](./assets/tech-stack-2024/zed-2024.png)
+![The build script for this site.](zed-2024.png)
 
 It's a great editor so far, and there's extensions for pretty much all the languages I use regularly, though not all of them work as seamlessly as they did in VSCode. In particular, the extensions for Astro and Swift cause me issues sometimes, but it's still a good enough experience that I'm not too upset by it, and I find it difficult to use any other editor for now. Maybe someday I'll find an editor I like more than Zed, but for now I'm sticking with it.
 

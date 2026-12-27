@@ -31,7 +31,7 @@ I'm defining **work** as the stuff you do but don't care much for. This is the s
 
 The labels I'm using here are just labels. Where each of your activities lies on this scale is entirely up to you. You might find what you do for work enjoyable and something you do outside of that boring. In that case, your work would be your "play" and your other activity might be your "work".
 
-![A diagram of the work-play scale. If your general outlook towards an activity is more positive, falls under "play". Otherwise, it's "work".](./assets/llms-are-different-now/work-play-scale.svg)
+![A diagram of the work-play scale. If your general outlook towards an activity is more positive, falls under "play". Otherwise, it's "work".](work-play-scale.svg)
 
 I think most people would be quite content with having their work somewhat automated away, provided they didn't face any consequences for it, so they could have more time for play. At the same time, people are vehemently against having their play taken away from them, even if that play looks like work to someone else.
 

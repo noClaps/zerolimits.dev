@@ -44,7 +44,7 @@ $$
 
 Here, $\ket{0}$ and $\ket{1}$ are the qubit's _basis states_. The definition of an eigenbasis is a bit complicated, but an easy way to imagine this is that a qubit exists on a unit circle, and these are the graph's $x$ and $y$ axes. The coefficients of the basis states then represent the actual $x$ and $y$ coordinates on that graph:
 
-![The unit circle on the $\ket{0}$-$\ket{1}$ plane. Qubits lie somewhere on the blue line in this plane. The red line shows the vector for the $\frac{1}{\sqrt{2}} \ket{0} + \frac{1}{\sqrt{2}} \ket{1}$ qubit lying halfway between the $\ket{0}$ and $\ket{1}$ axes.](./assets/quantum-information/unit-circle.svg)
+![The unit circle on the $\ket{0}$-$\ket{1}$ plane. Qubits lie somewhere on the blue line in this plane. The red line shows the vector for the $\frac{1}{\sqrt{2}} \ket{0} + \frac{1}{\sqrt{2}} \ket{1}$ qubit lying halfway between the $\ket{0}$ and $\ket{1}$ axes.](unit-circle.svg)
 
 > [!note] Orthonormality
 >

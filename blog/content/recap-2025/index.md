@@ -23,7 +23,7 @@ Last year, I talked about photo editing software, but this year I realised that 
 
 For my editor, I've stayed with Zed for the most part, though I did use Neovim for a bit this year. I also re-did my editor theme, and it's a lot closer to other themes like Ayu or GitHub Dark, with a few additions or changes that I thought would look good. Here's what it looks like:
 
-![Part of the build script for this site](./assets/recap-2025/zed-2025.png)
+![Part of the build script for this site](zed-2025.png)
 
 Extension support has also gotten much better in Zed, and a lot more things just work now. I don't use that many extensions, but I haven't encountered any issues so far. The editor itself is also progressing really nicely, though it's now at the stage where it's adding features I don't particularly care for. Maybe at some point I'll fork it and make a stripped down version, but for now I just turn things off in settings.
 

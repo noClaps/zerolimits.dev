@@ -30,4 +30,4 @@ friends: base
 	@cp friends/88x31.png friends/style.css dist/friends/
 
 imgoptim:
-	@imgoptim -r blog/content/assets/
+	@imgoptim -r blog/content/
