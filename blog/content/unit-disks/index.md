@@ -183,7 +183,7 @@ $$
 The probability of the second ace is said to be **dependent** on drawing the first ace. The actual probability is:
 
 $$
-\Pr(A_{1}\text{ and }A_{2}) = \frac{4}{52}\times \frac{3}{51} = \frac{3}{221}
+\Pr(A_{1}\text{ and }A_{2}) = \frac{4}{52}\times \frac{3}{51} = \frac{1}{221}
 $$
 
 Coming back to our pair of dice, what happens if the dice were somehow linked? Let's consider a scenario where each die on its own is fair so it doesn't matter which order you roll them in, but the dice are somehow linked together such that they have an increased probability of rolling the same number, such that when the first die rolls a number ${}n{}$, the second die has a 50% chance of also rolling ${}n{}$, and a 10% chance of rolling anything else. So if the first die rolled a 1, then the second die would be more likely to roll a 1 as well. We get a table of probabilities that looks something like this:

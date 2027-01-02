@@ -29,7 +29,7 @@ $$
 
 > [!note] Notation
 >
-> $\ket{0}$ is read as "ket 0", and it represents the part of the qubit's vector pointing in the $0$ direction. The counterpart to a "ket" is a "bra", written as $\bra{0}$. Together they make "bra-ket" notation, also known as _Dirac notation_. It's important to remember, the "0" and "1" here are **just labels**, they aren't real values. We could have just as well named them $\ket{h}$ and $\ket{t}$ and all of the math would work out exactly the same.
+> $\ket{0}$ is read as "ket 0", and it represents the part of the qubit's vector pointing in the ${}0{}$ direction. The counterpart to a "ket" is a "bra", written as $\bra{0}$. Together they make "bra-ket" notation, also known as _Dirac notation_. It's important to remember, the "0" and "1" here are **just labels**, they aren't real values. We could have just as well named them $\ket{h}$ and $\ket{t}$ and all of the math would work out exactly the same.
 >
 > Defining a bra is a bit complicated, but you can imagine it as the counterpart to a ket. The mathematical application of it is that, when you apply a bra to a ket, if the labels inside both are the same, then they cancel out to 1, otherwise they cancel out to 0:
 >
@@ -135,7 +135,7 @@ $$
 
 thus representing our fair coin's 50/50 chance of heads or tails.
 
-This brings with it another key observation: **the sum of the squares of the amplitudes must equal 1**. If we have a qubit $\ket{\psi}=a_{0}\ket{0}+a_{1}\ket{1}$, then the probability of measuring $0$ is $|a_{0}|^{2}$ and the probability of measuring $1$ is $|a_{1}|^{2}$. Since measuring must return _something_, the total probability must equal 100%, and therefore:
+This brings with it another key observation: **the sum of the squares of the amplitudes must equal 1**. If we have a qubit $\ket{\psi}=a_{0}\ket{0}+a_{1}\ket{1}$, then the probability of measuring ${}0{}$ is $|a_{0}|^{2}$ and the probability of measuring ${}1{}$ is $|a_{1}|^{2}$. Since measuring must return _something_, the total probability must equal 100%, and therefore:
 
 $$
 \Pr(0) + \Pr(1) + \dots = |a_{0}|^{2}+|a_{1}|^{2} + \dots = 1
@@ -687,7 +687,7 @@ $$
 >
 > Proving this for $\braket{ - | + }$ and $\braket{ - | - }$ is left as an exercise to the reader ;)
 
-Relabelling $0$ to $+$ and $1$ to $-$, we can write $X$ as:
+Relabelling ${}0{}$ to $+$ and ${}1{}$ to $-$, we can write $X$ as:
 
 $$
 X = \lambda_{+} \ket{v_{+}} \bra{v_{+}} + \lambda_{-} \ket{v_{-}} \bra{v_{-}}
@@ -1014,7 +1014,7 @@ $$
 \end{aligned}
 $$
 
-Here, we used the rule that $n\oplus n=0$, as we saw in the modulo 2 rules above. We ended up with the result $0 = 1$, which we know for a fact is nonsensical, and we didn't even assign any values to $a_0$, $a_1$, $b_0$ or $b_1$!
+Here, we used the rule that $n\oplus n=0$, as we saw in the modulo 2 rules above. We ended up with the result ${}0=1{}$, which we know for a fact is nonsensical, and we didn't even assign any values to $a_0$, $a_1$, $b_0$ or $b_1$!
 
 So that means that there don't exist any values where you can get 100% success, meaning out of our 4 equations at least one must not be satisfied, giving us an upper bound of 3/4 or 75% success, which we already achieved.
 
@@ -1077,7 +1077,7 @@ $$
 >
 > The statement $\braket{ \Phi | A \otimes B | \Phi } = \sum_{\alpha,\beta} \alpha\beta\Pr(\alpha,\beta)$ comes from the fact that measurement of a quantum system is equivalent to finding the expectation value. It holds true for any state and pair of operators $A$ and $B$ with eigenvalues $\pm 1$, not just the particular ones we've chosen here.
 
-Since both Alice and Bob decide to give the answer $0$ when their respective measurement outcome is $+1$, and $1$ when their respective measurement outcome is $-1$, we know that when $\alpha=\beta$, $a = b$. This means that we can rewrite that expression as
+Since both Alice and Bob decide to give the answer ${}0{}$ when their respective measurement outcome is $+1$, and ${}1{}$ when their respective measurement outcome is $-1$, we know that when $\alpha=\beta$, $a = b$. This means that we can rewrite that expression as
 
 $$
 \Pr(a \oplus b = 0|x,y) = \frac{1+\braket{ \Phi | A \otimes B | \Phi } }{2}
@@ -1100,7 +1100,7 @@ S(\theta) & = \cos(\theta)X + \sin(\theta)Z \\
 S(0) & = \cos(0)X + \sin(0)Z = X \\
 S\left( \frac{\pi}{4} \right) & = \cos\left( \frac{\pi}{4} \right)X + \sin\left( \frac{\pi}{4} \right)Z = \frac{X+Z}{\sqrt{ 2 }} \\
 S\left( \frac{\pi}{2} \right) & = \cos\left( \frac{\pi}{2} \right)X+\sin\left( \frac{\pi}{2} \right)Z = Z \\
-S\left( -\frac{\pi}{v} \right) & =\cos\left( -\frac{\pi}{4} \right)X+\sin\left( -\frac{\pi}{4} \right)Z = \frac{X-Z}{\sqrt{ 2 }}
+S\left( -\frac{\pi}{4} \right) & =\cos\left( -\frac{\pi}{4} \right)X+\sin\left( -\frac{\pi}{4} \right)Z = \frac{X-Z}{\sqrt{ 2 }}
 \end{aligned}
 $$
 
@@ -1116,7 +1116,7 @@ $$
 \end{aligned}
 $$
 
-We can simplify this a bit, knowing that $X \otimes X \ket{\Phi} = Z \otimes Z \ket{\Phi} + \ket{\Phi}$:
+We can simplify this a bit, knowing that $X \otimes X \ket{\Phi} = Z \otimes Z \ket{\Phi} = \ket{\Phi}$:
 
 $$
 \begin{aligned}
@@ -1192,7 +1192,7 @@ $$
  & \approx 0.854 \\
 \Pr(a \oplus b=0|x=1,y=0) & = \frac{\left( 1+\cos\left( \frac{\pi}{2}-\frac{\pi}{4} \right) \right)}{2} \\
  & = \frac{\left( 1+\cos\left( \frac{\pi}{4} \right) \right)}{2} \\
- & = \approx 0.854
+ & \approx 0.854
 \end{aligned}
 $$
 
